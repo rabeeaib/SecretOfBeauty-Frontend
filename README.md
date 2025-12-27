@@ -1,70 +1,165 @@
-# Getting Started with Create React App
+# SecretOfBeauty - Frontend 💄✨
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+**Full-stack E-commerce Beauty Store - React Frontend (Part 2 of 2)**
 
-## Available Scripts
+A modern, responsive beauty e-commerce platform built with React.
 
-In the project directory, you can run:
+---
 
-### `npm start`
+## 🔗 Project Links
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+- **Frontend Repository** (You are here): [SecretOfBeauty-Frontend](https://github.com/rabeeaib/SecretOfBeauty-Frontend)
+- **Backend Repository**: Coming soon (will be uploaded next)
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+> This project is split into two separate repositories as part of the full-stack architecture.
 
-### `npm test`
+---
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+## 📋 About The Project
 
-### `npm run build`
+SecretOfBeauty is a complete e-commerce platform for beauty products featuring:
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+- 🛍️ Product browsing by category (Makeup, Skin Care, Body Care)
+- 🔍 Smart search functionality
+- ❤️ Favorites/Wishlist system
+- 🛒 Shopping cart with real-time updates
+- 📦 Order management with pending/completed status
+- 👤 User authentication and account management
+- 📍 Shipping address tracking
+- 💳 Complete checkout process
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+---
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+## 🛠️ Built With
 
-### `npm run eject`
+- **React** - Frontend framework
+- **React Router** - Navigation
+- **Axios** - HTTP client
+- **Context API** - State management
+- **CSS3** - Styling
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+---
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+## 🚀 Getting Started
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+### Prerequisites
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+- Node.js (v14 or higher)
+- npm or yarn
+- Backend server running (see Backend repository)
 
-## Learn More
+### Installation
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+1. Clone the repository:
+```bash
+git clone https://github.com/rabeeaib/SecretOfBeauty-Frontend.git
+```
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+2. Navigate to project directory:
+```bash
+cd SecretOfBeauty-Frontend
+```
 
-### Code Splitting
+3. Install dependencies:
+```bash
+npm install
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+4. Start the development server:
+```bash
+npm start
+```
 
-### Analyzing the Bundle Size
+5. Open your browser and visit:
+```
+http://localhost:3009
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+---
 
-### Making a Progressive Web App
+## 📁 Project Structure
+```
+frontend/
+├── public/
+│   ├── images/
+│   │   ├── logo.png
+│   │   └── products/
+│   └── index.html
+├── src/
+│   ├── assets/
+│   ├── context/
+│   ├── pages/
+│   ├── services/
+│   ├── App.js
+│   └── index.js
+└── package.json
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+---
 
-### Advanced Configuration
+## 🌟 Features
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+### User Features
+- ✅ Browse 30+ beauty products
+- ✅ Search products by name
+- ✅ Filter by category
+- ✅ Add to favorites
+- ✅ Shopping cart management
+- ✅ Create and manage orders
+- ✅ Pending order system
+- ✅ Complete payment flow
+- ✅ Delete account option
 
-### Deployment
+### UI/UX
+- ✅ Responsive design
+- ✅ Modern, clean interface
+- ✅ Real-time cart updates
+- ✅ User-friendly navigation
+- ✅ Professional product displays
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+---
 
-### `npm run build` fails to minify
+## 🔗 API Integration
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+This frontend connects to the Spring Boot backend API:
+
+- **Base URL**: `http://localhost:8080/api`
+- **Endpoints**:
+  - `/auth/login` - User login
+  - `/auth/register` - User registration
+  - `/products` - Get all products
+  - `/cart` - Cart operations
+  - `/favorites` - Favorites operations
+  - `/orders` - Order management
+
+---
+
+## 👤 Author
+
+**Rabeea Ibrahim**
+
+- GitHub: [@rabeeaib](https://github.com/rabeeaib)
+
+---
+
+## 📝 License
+
+This project was created as part of a Full-stack Web Development course.
+
+---
+
+## 🙏 Acknowledgments
+
+- Product images from beauty brands
+- Icons and design inspiration from modern e-commerce platforms
+
+---
+
+## 📧 Contact
+
+For questions or feedback, please open an issue in this repository.
+
+---
+
+**Note**: Make sure the backend server is running before starting the frontend application.
+Update README with project details
