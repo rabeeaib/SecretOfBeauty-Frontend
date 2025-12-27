@@ -9,7 +9,7 @@ A modern, responsive beauty e-commerce platform built with React.
 ## 🔗 Project Links
 
 - **Frontend Repository** (You are here): [SecretOfBeauty-Frontend](https://github.com/rabeeaib/SecretOfBeauty-Frontend)
-- **Backend Repository**: Coming soon (will be uploaded next)
+- **Backend Repository**: [SecretOfBeauty-Backend](https://github.com/rabeeaib/SecretOfBeauty-Backend)
 
 > This project is split into two separate repositories as part of the full-stack architecture.
 
